@@ -57,3 +57,4 @@ The humor is intentionally edgy and internet-chaotic, but the content is written
 - [`src/data/gameContent.ts`](/Users/nikitapakhomov/ratiod-after-dark/src/data/gameContent.ts): prompts, cards, chaos deck, titles, modes
 - [`src/lib/game.ts`](/Users/nikitapakhomov/ratiod-after-dark/src/lib/game.ts): round creation, scoring, chaos, deck rotation
 - [`src/lib/storage.ts`](/Users/nikitapakhomov/ratiod-after-dark/src/lib/storage.ts): LocalStorage helpers
+# Party-App
